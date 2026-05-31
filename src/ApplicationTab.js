@@ -7,6 +7,7 @@ import {
   AdvisorTab,
   ComplianceTab,
   PatchTab,
+  RoadmapTab,
   RosTab,
   VulnerabilityTab,
 } from './components/SystemDetails';
@@ -28,6 +29,7 @@ const ApplicationTab = ({
     advisor: AdvisorTab,
     vulnerability: VulnerabilityTab,
     compliance: ComplianceTab,
+    roadmap: RoadmapTab,
     patch: PatchTab,
     ros: RosTab,
   };

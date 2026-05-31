@@ -343,6 +343,7 @@ export const TAB_REQUIRED_PERMISSIONS = {
     'compliance:system:read',
     'remediations:remediation:read',
   ],
+  roadmap: ['roadmap:*:read'],
   patch: ['patch:*:read'],
   ros: ['ros:*:read'],
 };

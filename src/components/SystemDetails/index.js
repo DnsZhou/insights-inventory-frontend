@@ -4,4 +4,5 @@ export { default as AdvisorTab } from './Advisor';
 export { default as OverviewTab } from './OverviewTab';
 export { default as DetailsTab } from './DetailsTab';
 export { default as PatchTab } from './Patch';
+export { default as RoadmapTab } from './Roadmap';
 export { default as RosTab } from './Ros';

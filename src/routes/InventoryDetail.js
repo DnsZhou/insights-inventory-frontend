@@ -82,6 +82,13 @@ const appList = {
       nonImage: true,
     },
     {
+      title: 'Roadmap',
+      name: 'roadmap',
+      component: (props) => (
+        <ApplicationTab appName="roadmap" title="Roadmap" {...props} />
+      ),
+    },
+    {
       title: 'Resource Optimization',
       name: 'ros',
       isVisible: false,
